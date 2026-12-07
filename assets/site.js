@@ -1,0 +1,1 @@
+document.addEventListener('click',e=>{const img=e.target.closest('img.zoom');if(img){const lb=document.getElementById('lightbox');lb.querySelector('img').src=img.src;lb.classList.add('open')}});document.addEventListener('keydown',e=>{if(e.key==='Escape'){document.getElementById('lightbox')?.classList.remove('open')}});

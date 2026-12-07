@@ -1,0 +1,327 @@
+[
+  {
+    "id": "operations-platform",
+    "num": "01",
+    "title": "Operations & Performance Reporting Platform",
+    "category": "Business intelligence \u00b7 Operations \u00b7 Data workflows",
+    "summary": "A connected operating view for performance, sales activity, advertising spend and team compensation, designed to reduce fragmented reporting and give different teams the right level of visibility.",
+    "challenge": "Operational decisions depended on information spread across tracking events, advertising data, team activity and compensation records. Different functions needed different views, definitions and access rules. The challenge was not simply to put charts on a page; it was to create a dependable reporting layer with consistent definitions and repeatable data feeds.",
+    "approach": "The work brought the reporting model, data refreshes, dashboard configuration and exception handling into one operating system. Metrics, filters, sections and views were configurable rather than hard-coded into every screen. Separate B2B and B2C reporting contexts were maintained, while compensation and sales views served more specific users.",
+    "workflow": [
+      "Source systems",
+      "Scheduled syncs",
+      "Normalised events",
+      "Metric definitions",
+      "Role-aware views"
+    ],
+    "role": [
+      "Mapped operational reporting requirements across B2B, B2C, compensation and P&L views.",
+      "Documented the source-to-dashboard flow and operational dependencies.",
+      "Worked through metric definitions, filters, exclusions and sales attribution requirements.",
+      "Coordinated AI-assisted implementation and configuration, then reviewed behaviour and documented troubleshooting.",
+      "Created a handover guide covering data feeds, access, refreshes and known limitations."
+    ],
+    "system": [
+      "Scheduled data feeds bring advertising and team-activity information into a shared reporting layer.",
+      "Event handling applies normalisation and attribution rules before metrics are presented.",
+      "Dashboard sections, filters and views are configurable, supporting different operational questions.",
+      "Access rules separate sensitive compensation and P&L views from general reporting.",
+      "Job logs and alerting provide a route to investigate failed or stale data feeds."
+    ],
+    "outcomes": [
+      "A single reporting surface for multiple operating functions.",
+      "More consistent definitions for sales, advertising and compensation reporting.",
+      "Role-specific views rather than one overloaded dashboard.",
+      "A documented operating model for refreshes, exceptions and handover."
+    ],
+    "limits": "The handover documented unresolved areas, including uncertainty around some event writers and the trigger responsible for recalculating certain compensation values. I do not claim every feed or calculation was independently verified end to end. No financial or performance uplift is published because the supplied workbook contains confidential partner-level data.",
+    "gallery": [
+      [
+        "ops-dashboard-1.jpg",
+        "Dashboard structure and reporting surface (sensitive values obscured)"
+      ],
+      [
+        "ops-dashboard-2.jpg",
+        "Additional operational dashboard view (data obscured)"
+      ],
+      [
+        "ops-dashboard-3.jpg",
+        "Reporting sections and charts (data obscured)"
+      ],
+      [
+        "ops-dashboard-4.jpg",
+        "Further dashboard view (data obscured)"
+      ]
+    ],
+    "diagram": "diagram-ops.svg",
+    "tags": [
+      "Reporting architecture",
+      "Metric definitions",
+      "Data operations",
+      "Role-based access",
+      "AI-assisted implementation"
+    ]
+  },
+  {
+    "id": "loan-buddy",
+    "num": "02",
+    "title": "Loan Buddy: Live-Transfer Operations Platform",
+    "category": "Product operations \u00b7 Marketplace workflow \u00b7 CRM integration",
+    "summary": "A two-sided workflow connecting internal agents with eligible lender teams, with eligibility checks, offer rounds, first-claim handling, credit accounting and status synchronisation.",
+    "challenge": "A live-transfer process needs more than a form and a phone number. It needs to validate a transfer request, find eligible recipients, manage competing claims, record the result and keep the surrounding CRM and reporting systems aligned.",
+    "approach": "The platform separated the agent workflow, lender workspace and staff controls. Transfer rules were handled centrally, while the interfaces exposed the actions each role needed. The workflow also connected transfer states to CRM tags and downstream tracking events.",
+    "workflow": [
+      "Agent request",
+      "Compliance checks",
+      "Eligible lenders",
+      "Claim + credit",
+      "Call handoff",
+      "Status sync"
+    ],
+    "role": [
+      "Defined and documented the operational journey across agent, lender and staff roles.",
+      "Worked through eligibility criteria, transfer states, edge cases and exception handling.",
+      "Coordinated the portal experience and the integrations connecting transfer events to CRM and reporting.",
+      "Tested the operating flow and documented troubleshooting for stuck transfers, alerts, credit requests and sync failures.",
+      "Prepared a technical handover that made dependencies and known limitations explicit."
+    ],
+    "system": [
+      "An agent initiates a transfer after required borrower details, consent and disclosure checks.",
+      "Eligibility rules evaluate organisation status, available credits, availability, operating hours, product coverage and state coverage.",
+      "Eligible lender users receive an offer. The first valid claim wins; the credit charge occurs at claim.",
+      "The internal agent bridges the call manually through the calling system and marks the transfer complete.",
+      "Transfer state changes synchronise to the CRM as a single current status tag and feed downstream tracking."
+    ],
+    "outcomes": [
+      "A defined workflow across three user groups: agents, lenders and staff.",
+      "Explicit eligibility and compliance checks before offers are sent.",
+      "A first-claim mechanism with credit ledger handling.",
+      "Transfer events connected to CRM status and reporting workflows.",
+      "A troubleshooting and handover guide for operating the platform."
+    ],
+    "limits": "The handover is clear that timers advanced only while relevant screens were open, call bridging was manual, credits were adjusted by staff, and billing integration was built but switched off. The code was not in a shared Git repository at handover. I therefore describe this as an implemented operational platform with documented limitations, not a fully hardened autonomous SaaS.",
+    "gallery": [
+      [
+        "loanbuddy-lender-1.jpg",
+        "Lender workspace: availability and organisation controls, identifying details obscured"
+      ],
+      [
+        "loanbuddy-lender-2.jpg",
+        "Lender portal view, account details obscured"
+      ],
+      [
+        "loanbuddy-staff-1.jpg",
+        "Internal operations interface, records obscured"
+      ],
+      [
+        "loanbuddy-staff-2.jpg",
+        "Staff workflow view, sensitive data obscured"
+      ],
+      [
+        "loanbuddy-lender-3.jpg",
+        "Additional lender-side interface, identifying details obscured"
+      ],
+      [
+        "loanbuddy-staff-3.jpg",
+        "Additional staff-side interface, records obscured"
+      ]
+    ],
+    "diagram": "diagram-loanbuddy.svg",
+    "tags": [
+      "Product workflow design",
+      "Eligibility logic",
+      "Role-based portals",
+      "CRM synchronisation",
+      "Operational handover"
+    ]
+  },
+  {
+    "id": "partner-site-factory",
+    "num": "03",
+    "title": "Partner Website Delivery System",
+    "category": "Fulfilment operations \u00b7 Website production \u00b7 Lead delivery",
+    "summary": "A repeatable delivery pipeline connecting partner intake, website generation, quality gates, deployment, analytics setup and lead handoff.",
+    "challenge": "Partner website work spans several teams and handoffs. Without a consistent process, intake details, build status, quality checks, deployment, analytics and lead routing can become disconnected. A site being published is not enough if its forms, tracking or delivery path are not working.",
+    "approach": "The delivery flow was structured around a partner brief and status-driven production process. Templates and build instructions standardised the starting point; quality checks were used before launch; tracking and form delivery were treated as part of fulfilment rather than an afterthought.",
+    "workflow": [
+      "Partner brief",
+      "Site generation",
+      "Quality checks",
+      "Deployment",
+      "Tracking + CRM"
+    ],
+    "role": [
+      "Documented the delivery lifecycle and the operating states used to move work through production.",
+      "Worked on reusable site templates and the process for generating partner-specific pages.",
+      "Defined quality checks for mobile presentation, page structure, SEO basics and lead capture.",
+      "Connected website intake and lead delivery requirements to the CRM workflow.",
+      "Prepared troubleshooting and handover documentation, including manual steps and dependencies."
+    ],
+    "system": [
+      "Partner information is collected in a structured brief and tracked through an operational status board.",
+      "A reusable template and generation process produces a first site build.",
+      "Automated checks and manual review cover mobile behaviour, page structure and key conversion paths.",
+      "Deployment and domain configuration complete the publishing step, with some domain actions remaining manual.",
+      "Analytics and form submissions are connected to the partner's reporting and CRM delivery path."
+    ],
+    "outcomes": [
+      "A repeatable operating pattern for partner website fulfilment.",
+      "Quality checks embedded in the process rather than left until after launch.",
+      "Lead capture and CRM delivery considered as part of the website handoff.",
+      "Clearer visibility into build status, dependencies and manual intervention points."
+    ],
+    "limits": "The handover identifies manual DNS/domain work and approval steps. Some publishing and reporting flows were not fully verified or had recent failures. This case study therefore presents the delivery framework and implemented components, not a claim that every partner site was created and launched with zero human intervention.",
+    "gallery": [
+      [
+        "workflow-notification-1.jpg",
+        "Operational notification evidence with channel and message details obscured"
+      ],
+      [
+        "workflow-notification-2.jpg",
+        "Workflow notification example, identifying details obscured"
+      ],
+      [
+        "workflow-notification-3.jpg",
+        "Additional operational workflow evidence, details obscured"
+      ]
+    ],
+    "diagram": "diagram-partner.svg",
+    "tags": [
+      "Fulfilment workflow",
+      "Reusable templates",
+      "Quality gates",
+      "Lead capture",
+      "Deployment operations"
+    ]
+  },
+  {
+    "id": "project-buddy",
+    "num": "04",
+    "title": "Project Buddy: Internal Work Management Platform",
+    "category": "Internal tooling \u00b7 Process automation \u00b7 Team operations",
+    "summary": "An internal work-management application with configurable boards, forms, automation rules, notifications and a controlled message queue.",
+    "challenge": "Operational work was spread across project boards and automation layers. The goal was to bring work tracking, forms and rule-based actions into one internal application, while preserving the workflows that still depended on existing systems.",
+    "approach": "The platform used board activity and form submissions as triggers. Configured rules evaluated conditions and queued actions. A scheduled sender processed notifications, while run records and job logs provided a way to inspect execution and troubleshoot failures.",
+    "workflow": [
+      "Board / form event",
+      "Rule conditions",
+      "Action queue",
+      "Notification send",
+      "Run history"
+    ],
+    "role": [
+      "Mapped the existing work-management use cases and the internal workflow requirements.",
+      "Worked on the configuration model for boards, forms, triggers, conditions and actions.",
+      "Documented how automation rules, scheduled jobs and notification delivery fit together.",
+      "Prepared operational notes covering dependencies, run history and troubleshooting.",
+      "Identified which external processes still relied on the previous work-management platform."
+    ],
+    "system": [
+      "Items, comments, assignments, date changes and public form submissions can initiate rule evaluation.",
+      "Rules are stored as configurable records with trigger, condition and action definitions.",
+      "Actions are queued for asynchronous delivery rather than sent directly during every trigger.",
+      "A scheduled process sends due Slack and email messages and tracks attempts and errors.",
+      "Run history and job logs support operational investigation."
+    ],
+    "outcomes": [
+      "A configurable internal work-management model rather than fixed one-off workflows.",
+      "Forms and board events connected to rule-based actions.",
+      "Queued notification delivery with retries and run logging.",
+      "A documented migration boundary showing which surrounding workflows still depended on the legacy platform."
+    ],
+    "limits": "The handover recorded 75 rules marked Live, but only two live runs and two Slack messages in the logs at that point; no email had been sent. I do not present the rule count as proof of successful production usage. This is an internal platform build with limited validation evidence at handover.",
+    "gallery": [
+      [
+        "projectbuddy-1.jpg",
+        "Board and task workspace with task content obscured"
+      ],
+      [
+        "projectbuddy-2.jpg",
+        "Internal board interface, records obscured"
+      ],
+      [
+        "projectbuddy-3.jpg",
+        "Project workspace view, identifying details obscured"
+      ],
+      [
+        "projectbuddy-4.jpg",
+        "Automation builder interface, rule content obscured"
+      ],
+      [
+        "projectbuddy-5.jpg",
+        "Additional platform interface, content obscured"
+      ],
+      [
+        "projectbuddy-6.jpg",
+        "Internal workflow configuration view, details obscured"
+      ]
+    ],
+    "diagram": "diagram-projectbuddy.svg",
+    "tags": [
+      "Internal platform",
+      "Workflow rules",
+      "Forms",
+      "Notification queue",
+      "Operational documentation"
+    ]
+  },
+  {
+    "id": "crm-operations",
+    "num": "05",
+    "title": "CRM & Lead Operations Workflows",
+    "category": "CRM operations \u00b7 Lead lifecycle \u00b7 Team notifications",
+    "summary": "A set of operational workflows connecting lead intake, qualification signals, internal notifications, CRM status changes and downstream reporting.",
+    "challenge": "Lead operations involve multiple handoffs: a new record enters, qualification data is added, the right team is alerted, an agent takes action and the result must be visible to sales and reporting teams. The main risk is a silent break between systems or a status that no longer reflects the latest event.",
+    "approach": "The documented workflows used clear status transitions, CRM tags and notification triggers to connect the lead lifecycle. Operational notes described the conditions that cause a workflow to run, where to inspect execution history and what dependencies can interrupt delivery.",
+    "workflow": [
+      "Lead enters",
+      "Qualification update",
+      "Status / tag",
+      "Team alert",
+      "CRM + reporting"
+    ],
+    "role": [
+      "Mapped lead lifecycle stages and the handoffs between qualification, sales and operations.",
+      "Configured and documented CRM workflow triggers, tags and notification conditions.",
+      "Connected key status changes to internal notifications and downstream tracking events.",
+      "Identified duplicate-alert behaviour, missing deduplication and retry-related double-count risks.",
+      "Wrote troubleshooting steps so operators could verify the event trail rather than guess."
+    ],
+    "system": [
+      "A lead enters through a form or CRM process and receives qualification fields.",
+      "A status change triggers the relevant internal alert or routing action.",
+      "Transfer-related status tags represent the current state and are consumed by downstream workflows.",
+      "Events are passed into tracking/reporting systems for operational visibility.",
+      "Execution logs and sync logs help isolate failures across the handoff."
+    ],
+    "outcomes": [
+      "Clearer lead lifecycle states and operational ownership.",
+      "More consistent alerts for important qualification and transfer events.",
+      "CRM status changes connected to downstream reporting.",
+      "Documented failure modes, including duplicate notifications and retry double-count risks."
+    ],
+    "limits": "The handover explicitly notes that some alerts had no deduplication, some retries could re-trigger tracking events, and certain upstream qualification logic was owned by another team. This case study is about the workflow architecture and operational integration, not ownership of every upstream decision or a claim of perfect automation.",
+    "gallery": [
+      [
+        "workflow-notification-1.jpg",
+        "Internal notification workflow evidence, sensitive details obscured"
+      ],
+      [
+        "workflow-notification-2.jpg",
+        "Team alert example, message and channel details obscured"
+      ],
+      [
+        "workflow-notification-3.jpg",
+        "Additional workflow evidence, details obscured"
+      ]
+    ],
+    "diagram": "diagram-crm.svg",
+    "tags": [
+      "CRM workflow design",
+      "Lead lifecycle",
+      "Status management",
+      "Alerting",
+      "Troubleshooting"
+    ]
+  }
+]
