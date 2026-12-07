@@ -31,3 +31,13 @@ This is a static site. No build command is required.
 Recommended: push the extracted folder to GitHub and connect the repository to Netlify. Netlify will redeploy on each push.
 
 Before publishing, inspect the screenshot galleries and confirm that every piece of project material is approved for public use.
+
+Resume link: https://drive.google.com/file/d/1bhkcgZ2Fh0HMcdjBBgFiWgWcTWD3p-ZT/view?usp=drive_link
+Image behavior: project screenshots display using full-image containment in the page and open in a keyboard-accessible gallery viewer with previous/next navigation.
+
+
+NEW CASE STUDY — COLD SMS / LEAD GENERATION AUTOMATION
+Open cold-sms-automation.html from the site or use the new card on the homepage.
+The case study documents the three n8n workflow stages, Google Sheets queue/configuration, selected Slack alerts and the manual handoff boundary. Screenshots have had workspace headers and identifying details masked.
+Important: the documented pipeline ends at semi-filtered files. AI/deeper filtering and CRM import were manual or disconnected in the handover version; do not describe this as automated SMS sending.
+Before public deployment, confirm you are authorised to publish the anonymised workflow screenshots and case-study description.
