@@ -1,24 +1,33 @@
-HRISHI KUMAR PORTFOLIO WEBSITE
+HRISHI KUMAR — MARKETING AUTOMATION PORTFOLIO
 
-This is the full static portfolio website, not a preview-only mockup.
-- index.html: homepage and selected work.
-- operations-platform.html, loan-buddy.html, partner-site-factory.html, project-buddy.html, crm-operations.html: detailed case study pages.
-- assets/: CSS, JavaScript, workflow diagrams and sanitised screenshots.
+This is a static, responsive portfolio website positioning Hrishi as a Marketing Automation Specialist with experience across performance marketing, paid media operations, CRM and lead lifecycle automation, SEO/local search workflows, content operations and marketing reporting.
 
-Run locally:
-Open index.html in a browser, or serve this folder with any static web server.
+PAGES
+- index.html — homepage and selected marketing work
+- operations-platform.html — Paid Media & Marketing Performance Reporting
+- crm-operations.html — Marketing Automation & Lead Lifecycle
+- partner-site-factory.html — SEO, Local Search & Content Automation
+- loan-buddy.html — Lead Distribution & Live-Transfer Operations
+- project-buddy.html — supporting internal work-management case study
 
-Deploy:
-Upload the complete folder to Netlify, or create a new Vercel project and deploy it as a static site. No build command is required; the output directory is the project root.
+VISUAL EVIDENCE
+- Real dashboard screenshots from the supplied project archive.
+- Real GoHighLevel workflow-builder screenshots from the supplied archive.
+- Original Loan Buddy portal captures with only selected identifying details removed.
+- Original process diagrams authored for this portfolio. Diagrams are labelled as diagrams, not represented as screenshots.
 
-Important:
-- Project screenshots have been redacted for first-pass public presentation. Review them at full size before publishing.
-- Obtain any required former-employer approval before publishing.
-- Project claims are intentionally limited to the supplied archives and handover notes. Known limitations are stated.
-- Contact currently links to LinkedIn. Add a public professional email only if you want it displayed.
+PRIVACY / ACCURACY
+- Client and company names, personal contact details and internal identifiers are selectively removed or replaced.
+- Dashboard metric values are retained as visible interface evidence; they are not presented as independently verified business outcomes or uplift attributable to Hrishi.
+- The SEO case study describes documented weekly blog, Google Business Profile, analytics and lead-intake workflows. It does not promise ranking or lead-growth results.
+- Known handover limitations are disclosed on the relevant case study pages.
+- Publication remains subject to applicable former-employer confidentiality obligations. Review all screenshots before publishing.
 
-FINAL QA
-- Checked all six HTML pages for broken local page, anchor and image references.
-- No broken local references were found in the final QA pass.
-- The site is static and ready to deploy; it has not been published to a live domain.
-- Before public release, confirm you are permitted to share the sanitised screenshots and project descriptions.
+DEPLOY
+This is a static site. No build command is required.
+- Publish directory: repository root (.)
+- Build command: leave blank
+- Entry point: index.html
+Recommended: push the extracted folder to GitHub and connect the repository to Netlify. Netlify will redeploy on each push.
+
+Before publishing, inspect the screenshot galleries and confirm that every piece of project material is approved for public use.
