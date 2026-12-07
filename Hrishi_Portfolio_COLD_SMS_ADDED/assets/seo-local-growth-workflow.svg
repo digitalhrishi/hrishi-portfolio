@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="820" viewBox="0 0 1500 820">
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#f4a261"/><stop offset="1" stop-color="#e76f51"/></linearGradient></defs>
+<rect width="1500" height="820" rx="34" fill="#fffaf4"/>
+<text x="80" y="95" font-family="Arial" font-size="24" font-weight="700" fill="#8a4b30" letter-spacing="4">LOCAL SEARCH + CONTENT OPERATIONS</text>
+<text x="80" y="155" font-family="Arial" font-size="48" font-weight="700" fill="#18253b">One partner record. A repeatable growth workflow.</text>
+<g font-family="Arial">
+<rect x="80" y="245" width="280" height="150" rx="20" fill="#fff" stroke="#f2c7aa" stroke-width="3"/>
+<text x="110" y="295" font-size="22" font-weight="700" fill="#18253b">Partner intake</text><text x="110" y="337" font-size="18" fill="#657084">Business details · services</text><text x="110" y="366" font-size="18" fill="#657084">locations · brand inputs</text>
+<path d="M365 320 H420" stroke="#e76f51" stroke-width="5"/><path d="M410 307 L425 320 L410 333" fill="none" stroke="#e76f51" stroke-width="5"/>
+<rect x="435" y="245" width="280" height="150" rx="20" fill="#fff" stroke="#f2c7aa" stroke-width="3"/>
+<text x="465" y="295" font-size="22" font-weight="700" fill="#18253b">Website + SEO</text><text x="465" y="337" font-size="18" fill="#657084">Local pages · metadata</text><text x="465" y="366" font-size="18" fill="#657084">mobile + quality checks</text>
+<path d="M720 320 H775" stroke="#e76f51" stroke-width="5"/><path d="M765 307 L780 320 L765 333" fill="none" stroke="#e76f51" stroke-width="5"/>
+<rect x="790" y="245" width="280" height="150" rx="20" fill="#fff" stroke="#f2c7aa" stroke-width="3"/>
+<text x="820" y="295" font-size="22" font-weight="700" fill="#18253b">Weekly content</text><text x="820" y="337" font-size="18" fill="#657084">Blog creation · publish</text><text x="820" y="366" font-size="18" fill="#657084">site rebuild · content log</text>
+<path d="M1075 320 H1130" stroke="#e76f51" stroke-width="5"/><path d="M1120 307 L1135 320 L1120 333" fill="none" stroke="#e76f51" stroke-width="5"/>
+<rect x="1145" y="245" width="280" height="150" rx="20" fill="#fff" stroke="#f2c7aa" stroke-width="3"/>
+<text x="1175" y="295" font-size="22" font-weight="700" fill="#18253b">Local visibility</text><text x="1175" y="337" font-size="18" fill="#657084">Google Business posts</text><text x="1175" y="366" font-size="18" fill="#657084">reviews · profile updates</text>
+<path d="M930 410 V485 H330 V550" fill="none" stroke="#e76f51" stroke-width="4" stroke-dasharray="10 10"/>
+<path d="M330 540 L317 557 L343 557 Z" fill="#e76f51"/>
+<rect x="80" y="565" width="500" height="165" rx="20" fill="#18253b"/>
+<text x="120" y="620" font-size="23" font-weight="700" fill="#fff">Measurement + lead handoff</text><text x="120" y="662" font-size="18" fill="#d9e2ef">GA4 · Search Console · lead capture</text><text x="120" y="694" font-size="18" fill="#d9e2ef">spam checks · CRM delivery · run logs</text>
+<rect x="650" y="565" width="775" height="165" rx="20" fill="#fbe8db"/>
+<text x="690" y="620" font-size="23" font-weight="700" fill="#8a4b30">Human approval stays in the loop</text><text x="690" y="662" font-size="18" fill="#6b5660">Sensitive profile edits and client-facing reports route for review</text><text x="690" y="694" font-size="18" fill="#6b5660">before delivery; scheduled jobs are logged for follow-up.</text>
+</g></svg>
