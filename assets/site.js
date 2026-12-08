@@ -1,5 +1,18 @@
 (()=>{
 const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+// Mobile navigation: keyboard/touch accessible, closes after navigation.
+const nav=document.querySelector('.navlinks');
+const navin=document.querySelector('.navin');
+if(nav&&navin){
+ const toggle=document.createElement('button');toggle.className='mobile-nav-toggle';toggle.type='button';toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-controls','primary-navigation');toggle.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span>';
+ nav.id='primary-navigation';navin.insertBefore(toggle,nav);
+ const closeNav=()=>{nav.classList.remove('is-open');toggle.setAttribute('aria-expanded','false');toggle.querySelector('span').textContent='Menu'};
+ toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));nav.classList.toggle('is-open',open);toggle.querySelector('span').textContent=open?'Close':'Menu'});
+ nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{if(window.matchMedia('(max-width: 900px)').matches)closeNav()}));
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeNav();nav.querySelectorAll('details[open]').forEach(d=>d.open=false)}});
+ window.addEventListener('resize',()=>{if(window.innerWidth>900)closeNav()});
+}
+
 const bar=document.createElement('div');bar.className='scroll-progress';document.body.prepend(bar);
 const update=()=>{const max=document.documentElement.scrollHeight-innerHeight;bar.style.width=(max>0?(scrollY/max)*100:0)+'%'};addEventListener('scroll',update,{passive:true});update();
 if(!reduce&&'IntersectionObserver'in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.card,.panel,.more,.feature,.gallery figure,.section-head').forEach(el=>{el.classList.add('reveal');io.observe(el)})}
