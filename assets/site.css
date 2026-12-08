@@ -186,3 +186,23 @@ html,body{max-width:100%;overflow-x:clip}
  .footer-social{gap:8px}
 }
 @media(max-width:900px){.navlinks>a{display:flex!important}}
+
+/* Final readability and case-study menu polish */
+.hero-lede,
+.detail-hero .lede{color:#4f5b6c}
+.metric-caution{color:#596579}
+.case-meta{color:#596579}
+.toc a{color:#45536a;border-color:#ddcfc4;background:#fffdfb}
+.case-dropdown{color:#45536a}
+.case-dropdown summary{font-size:13px;color:#45536a;gap:7px;justify-content:flex-start}
+.case-dropdown summary span{display:inline-flex;align-items:center;justify-content:center;width:19px;height:19px;margin-left:0;border:1px solid #cdb9aa;border-radius:5px;background:#fff;font-size:13px;line-height:1;color:#45536a;transition:transform .18s ease}
+.case-dropdown[open] summary span{transform:rotate(180deg)}
+.case-menu{background:#fffdfb;border-color:#eadfd5;box-shadow:0 14px 32px #6f51301c}
+.case-menu a{color:#45536a}
+.case-menu a:hover{background:#fff0e7;color:#b85a3d}
+@media(max-width:900px){
+ .navlinks>.case-dropdown summary{justify-content:flex-start!important;gap:9px!important;font-size:14px!important}
+ .navlinks>.case-dropdown summary span{width:20px;height:20px;font-size:14px}
+ .case-menu{margin-left:12px;width:calc(100% - 12px);border-radius:10px}
+ .case-menu a{font-size:14px;padding:12px 13px}
+}
