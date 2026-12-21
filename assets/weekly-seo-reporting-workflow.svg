@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc">
+<title id="title">Weekly SEO reporting and client delivery workflow</title>
+<desc id="desc">Website and Google Business Profile performance data, together with partner-specific SEO action logs, feed a weekly PDF report. The draft is reviewed in Slack, revised when requested, and automatically sent to the partner after approval.</desc>
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#c66b48"/></marker></defs>
+<rect width="1600" height="920" rx="34" fill="#fffaf4"/>
+<text x="80" y="80" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="4" fill="#a45d40">WEEKLY SEO REPORTING + CLIENT DELIVERY</text>
+<text x="80" y="145" font-family="Arial,sans-serif" font-size="47" font-weight="700" fill="#18253b">Results, delivered work and next steps in one report.</text>
+<g font-family="Arial,sans-serif">
+  <rect x="80" y="210" width="640" height="185" rx="22" fill="#fff" stroke="#e9c9b4" stroke-width="3"/>
+  <text x="120" y="262" font-size="25" font-weight="700" fill="#18253b">1. Performance data</text>
+  <text x="120" y="308" font-size="19" fill="#566579">Website backend: valid lead-form submissions</text>
+  <text x="120" y="340" font-size="19" fill="#566579">Website traffic and Google Business Profile</text>
+  <text x="120" y="372" font-size="19" fill="#566579">direction requests + call-button clicks</text>
+
+  <rect x="880" y="210" width="640" height="185" rx="22" fill="#fff" stroke="#e9c9b4" stroke-width="3"/>
+  <text x="920" y="262" font-size="25" font-weight="700" fill="#18253b">2. Partner-specific SEO Actions log</text>
+  <text x="920" y="308" font-size="19" fill="#566579">Website + Google Business Profile changes</text>
+  <text x="920" y="340" font-size="19" fill="#566579">logged by workflows as they happen</text>
+  <text x="920" y="372" font-size="19" fill="#566579">Completed work for the reporting week</text>
+
+  <path d="M400 402 L620 482" stroke="#c66b48" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+  <path d="M1200 402 L980 482" stroke="#c66b48" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+
+  <rect x="390" y="485" width="820" height="140" rx="22" fill="#18253b"/>
+  <text x="450" y="540" font-size="28" font-weight="700" fill="#fff">3. Generate the weekly PDF</text>
+  <text x="450" y="584" font-size="20" fill="#dbe4ee">Performance metrics · completed work · next week's planned activity</text>
+
+  <path d="M800 632 V672 H540 V710" stroke="#c66b48" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+  <rect x="80" y="715" width="930" height="145" rx="20" fill="#fbe8db" stroke="#e9c9b4" stroke-width="2"/>
+  <text x="120" y="765" font-size="24" font-weight="700" fill="#8a4b30">4. Slack review + revision loop</text>
+  <text x="120" y="807" font-size="18" fill="#6b5660">Review the draft · request edits by button · Claude-assisted revision</text>
+  <text x="120" y="837" font-size="18" fill="#6b5660">returns the updated report to Slack for another review</text>
+
+  <path d="M1010 787 H1080" stroke="#c66b48" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+  <rect x="1090" y="715" width="430" height="145" rx="20" fill="#e9f1e8" stroke="#9ab89d" stroke-width="2"/>
+  <text x="1130" y="765" font-size="24" font-weight="700" fill="#264b35">5. Approve</text>
+  <text x="1130" y="807" font-size="18" fill="#45624d">Workflow automatically delivers</text>
+  <text x="1130" y="837" font-size="18" fill="#45624d">the approved report to the partner</text>
+</g>
+<text x="80" y="895" font-family="Arial,sans-serif" font-size="16" fill="#7b8795">Report creation, revisions and delivery are automated; final approval remains a human checkpoint.</text>
+</svg>
