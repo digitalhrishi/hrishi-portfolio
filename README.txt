@@ -1,13 +1,14 @@
 HRISHI KUMAR — MARKETING AUTOMATION PORTFOLIO
 
-This is a static, responsive portfolio website positioning Hrishi as a Marketing Automation Specialist with experience across performance marketing, paid media operations, CRM and lead lifecycle automation, SEO/local search workflows, content operations and marketing reporting.
+This is a static, responsive portfolio website positioning Hrishi around marketing automation and operations, with experience across performance marketing, paid media operations, CRM and lead lifecycle automation, website and local SEO delivery, lead generation and marketing reporting.
 
 PAGES
 - index.html — homepage and selected marketing work
 - operations-platform.html — Paid Media & Marketing Performance Reporting
 - crm-operations.html — Marketing Automation & Lead Lifecycle
-- partner-site-factory.html — SEO, Local Search & Content Automation
+- partner-site-factory.html — Automated Website, SEO & Client Reporting
 - loan-buddy.html — Lead Distribution & Live-Transfer Operations
+- cold-sms-automation.html — Multi-Niche Lead Generation & Cold SMS Automation
 - project-buddy.html — supporting internal work-management case study
 
 VISUAL EVIDENCE
@@ -19,8 +20,10 @@ VISUAL EVIDENCE
 PRIVACY / ACCURACY
 - Client and company names, personal contact details and internal identifiers are selectively removed or replaced.
 - Dashboard metric values are retained as visible interface evidence; they are not presented as independently verified business outcomes or uplift attributable to Hrishi.
-- The SEO case study describes documented weekly blog, Google Business Profile, analytics and lead-intake workflows. It does not promise ranking or lead-growth results.
-- Known handover limitations are disclosed on the relevant case study pages.
+- The SEO case study documents website fulfilment, weekly blog and Google Business Profile activity, review-response workflows, lead intake and a weekly PDF client-reporting process. Reports combine website and profile performance data with partner-specific SEO Actions logs, are reviewed in Slack, can be revised through an automated feedback step, and are delivered automatically after internal approval.
+- The final approval checkpoint is human-controlled. Do not describe weekly report delivery as bypassing review or as fully unattended end to end.
+- The SEO case study does not promise search-ranking or lead-growth results.
+- Known handover limitations and human approval boundaries are disclosed on the relevant case study pages.
 - Publication remains subject to applicable former-employer confidentiality obligations. Review all screenshots before publishing.
 
 DEPLOY
@@ -28,7 +31,7 @@ This is a static site. No build command is required.
 - Publish directory: repository root (.)
 - Build command: leave blank
 - Entry point: index.html
-Recommended: push the extracted folder to GitHub and connect the repository to Netlify. Netlify will redeploy on each push.
+Deploy the site through the existing hosting setup or another static-site host. The site does not require a platform-specific build step.
 
 Before publishing, inspect the screenshot galleries and confirm that every piece of project material is approved for public use.
 

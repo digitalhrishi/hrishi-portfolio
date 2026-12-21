@@ -3,7 +3,7 @@
     "id": "operations-platform",
     "num": "01",
     "title": "Operations & Performance Reporting Platform",
-    "category": "Business intelligence \u00b7 Operations \u00b7 Data workflows",
+    "category": "Business intelligence · Operations · Data workflows",
     "summary": "A connected operating view for performance, sales activity, advertising spend and team compensation, designed to reduce fragmented reporting and give different teams the right level of visibility.",
     "challenge": "Operational decisions depended on information spread across tracking events, advertising data, team activity and compensation records. Different functions needed different views, definitions and access rules. The challenge was not simply to put charts on a page; it was to create a dependable reporting layer with consistent definitions and repeatable data feeds.",
     "approach": "The work brought the reporting model, data refreshes, dashboard configuration and exception handling into one operating system. Metrics, filters, sections and views were configurable rather than hard-coded into every screen. Separate B2B and B2C reporting contexts were maintained, while compensation and sales views served more specific users.",
@@ -66,7 +66,7 @@
     "id": "loan-buddy",
     "num": "02",
     "title": "Loan Buddy: Live-Transfer Operations Platform",
-    "category": "Product operations \u00b7 Marketplace workflow \u00b7 CRM integration",
+    "category": "Product operations · Marketplace workflow · CRM integration",
     "summary": "A two-sided workflow connecting internal agents with eligible lender teams, with eligibility checks, offer rounds, first-claim handling, credit accounting and status synchronisation.",
     "challenge": "A live-transfer process needs more than a form and a phone number. It needs to validate a transfer request, find eligible recipients, manage competing claims, record the result and keep the surrounding CRM and reporting systems aligned.",
     "approach": "The platform separated the agent workflow, lender workspace and staff controls. Transfer rules were handled centrally, while the interfaces exposed the actions each role needed. The workflow also connected transfer states to CRM tags and downstream tracking events.",
@@ -138,39 +138,41 @@
   {
     "id": "partner-site-factory",
     "num": "03",
-    "title": "Partner Website Delivery System",
-    "category": "Fulfilment operations \u00b7 Website production \u00b7 Lead delivery",
-    "summary": "A repeatable delivery pipeline connecting partner intake, website generation, quality gates, deployment, analytics setup and lead handoff.",
-    "challenge": "Partner website work spans several teams and handoffs. Without a consistent process, intake details, build status, quality checks, deployment, analytics and lead routing can become disconnected. A site being published is not enough if its forms, tracking or delivery path are not working.",
-    "approach": "The delivery flow was structured around a partner brief and status-driven production process. Templates and build instructions standardised the starting point; quality checks were used before launch; tracking and form delivery were treated as part of fulfilment rather than an afterthought.",
+    "title": "Automated Website, SEO & Client Reporting",
+    "category": "Website delivery · Local SEO · Reporting automation",
+    "summary": "An ongoing partner-delivery system connecting website onboarding, weekly SEO activity, Google Business Profile management, lead capture and automated weekly client reports.",
+    "challenge": "Partner websites need ongoing delivery after launch: content and profile activity must stay consistent, enquiries must reach the right team, and clients need a clear record of results and work completed. Without a connected operating process, website activity, local visibility, lead handling and client communication become separate tasks across multiple partners.",
+    "approach": "The process connects partner intake and website fulfilment with scheduled content and local-search activity, lead capture, performance tracking and a weekly PDF reporting workflow. A partner-specific SEO Actions log records completed changes so each report can show both performance and the work delivered.",
     "workflow": [
-      "Partner brief",
-      "Site generation",
-      "Quality checks",
-      "Deployment",
-      "Tracking + CRM"
+      "Partner intake + website delivery",
+      "Weekly SEO + GBP activity",
+      "Lead + performance tracking",
+      "SEO Actions activity log",
+      "Weekly report + approval + delivery"
     ],
     "role": [
-      "Documented the delivery lifecycle and the operating states used to move work through production.",
-      "Worked on reusable site templates and the process for generating partner-specific pages.",
-      "Defined quality checks for mobile presentation, page structure, SEO basics and lead capture.",
-      "Connected website intake and lead delivery requirements to the CRM workflow.",
-      "Prepared troubleshooting and handover documentation, including manual steps and dependencies."
+      "Worked on the repeatable website, SEO and local-search delivery lifecycle.",
+      "Mapped recurring blog, Google Business Profile and review-response workflows.",
+      "Connected website lead capture and tracking to partner operations.",
+      "Designed the activity-log and weekly reporting handoff so completed work could be retrieved per partner.",
+      "Documented the Slack review, revision and approval flow for automated client report delivery."
     ],
     "system": [
-      "Partner information is collected in a structured brief and tracked through an operational status board.",
-      "A reusable template and generation process produces a first site build.",
-      "Automated checks and manual review cover mobile behaviour, page structure and key conversion paths.",
-      "Deployment and domain configuration complete the publishing step, with some domain actions remaining manual.",
-      "Analytics and form submissions are connected to the partner's reporting and CRM delivery path."
+      "Partner information is collected through a structured brief and tracked through the delivery process.",
+      "Website SEO, weekly blog publishing, Google Business Profile activity and review responses follow configured workflows.",
+      "Website forms are validated and routed to the correct partner CRM; performance data is collected for reporting.",
+      "Applicable website and Google Business Profile changes create partner-specific entries in a central SEO Actions log, with Claude-assisted notes describing the work.",
+      "Each week, the reporting workflow combines website leads, website traffic and Google Business Profile interactions with the previous week's activity log and the next week's planned work.",
+      "A PDF report is generated from a template and sent to Slack. Edit requests are passed back to the workflow; Claude assists with revisions, and the updated report returns to Slack.",
+      "After internal approval, the report is automatically delivered to the partner."
     ],
     "outcomes": [
-      "A repeatable operating pattern for partner website fulfilment.",
-      "Quality checks embedded in the process rather than left until after launch.",
-      "Lead capture and CRM delivery considered as part of the website handoff.",
-      "Clearer visibility into build status, dependencies and manual intervention points."
+      "A repeatable operating pattern for partner website and SEO fulfilment.",
+      "A partner-specific activity history covering applicable website and local-search changes.",
+      "Weekly reports that combine genuine website leads, website traffic, Google Business Profile interactions and completed work.",
+      "A Slack-based review and revision loop with automatic client delivery after approval."
     ],
-    "limits": "The handover identifies manual DNS/domain work and approval steps. Some publishing and reporting flows were not fully verified or had recent failures. This case study therefore presents the delivery framework and implemented components, not a claim that every partner site was created and launched with zero human intervention.",
+    "limits": "The weekly reporting workflow automates report preparation, revision handling and client delivery after human approval. Some domain/DNS work and sensitive profile changes can still require manual handling. The case study does not claim guaranteed search-ranking gains or lead growth.",
     "gallery": [
       [
         "workflow-notification-1.jpg",
@@ -185,20 +187,20 @@
         "Additional operational workflow evidence, details obscured"
       ]
     ],
-    "diagram": "diagram-partner.svg",
+    "diagram": "weekly-seo-reporting-workflow.svg",
     "tags": [
-      "Fulfilment workflow",
-      "Reusable templates",
-      "Quality gates",
-      "Lead capture",
-      "Deployment operations"
+      "Website fulfilment",
+      "Local SEO",
+      "Google Business Profile",
+      "Activity logging",
+      "Weekly client reports"
     ]
   },
   {
     "id": "project-buddy",
     "num": "04",
     "title": "Project Buddy: Internal Work Management Platform",
-    "category": "Internal tooling \u00b7 Process automation \u00b7 Team operations",
+    "category": "Internal tooling · Process automation · Team operations",
     "summary": "An internal work-management application with configurable boards, forms, automation rules, notifications and a controlled message queue.",
     "challenge": "Operational work was spread across project boards and automation layers. The goal was to bring work tracking, forms and rule-based actions into one internal application, while preserving the workflows that still depended on existing systems.",
     "approach": "The platform used board activity and form submissions as triggers. Configured rules evaluated conditions and queued actions. A scheduled sender processed notifications, while run records and job logs provided a way to inspect execution and troubleshoot failures.",
@@ -269,7 +271,7 @@
     "id": "crm-operations",
     "num": "05",
     "title": "CRM & Lead Operations Workflows",
-    "category": "CRM operations \u00b7 Lead lifecycle \u00b7 Team notifications",
+    "category": "CRM operations · Lead lifecycle · Team notifications",
     "summary": "A set of operational workflows connecting lead intake, qualification signals, internal notifications, CRM status changes and downstream reporting.",
     "challenge": "Lead operations involve multiple handoffs: a new record enters, qualification data is added, the right team is alerted, an agent takes action and the result must be visible to sales and reporting teams. The main risk is a silent break between systems or a status that no longer reflects the latest event.",
     "approach": "The documented workflows used clear status transitions, CRM tags and notification triggers to connect the lead lifecycle. Operational notes described the conditions that cause a workflow to run, where to inspect execution history and what dependencies can interrupt delivery.",
